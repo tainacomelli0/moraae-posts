@@ -1,2 +1,3 @@
 LUA-20261203-1-LI publicado 03/12/2026 08:41
 LUA-20261203-1-ST publicado 03/12/2026 08:42
+LUA-20261203-1-IG publicado 03/12/2026 08:41 (API retornou erro de limite, mas o post consta no perfil: media 18193318225412718)
