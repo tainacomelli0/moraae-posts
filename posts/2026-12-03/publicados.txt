@@ -4,3 +4,4 @@ LUA-20261203-1-IG publicado 03/12/2026 08:41 (API retornou erro de limite, mas o
 LUA-20261203-2-LI publicado 03/12/2026 12:08 (urn:li:share:7534272409244393473)
 LUA-20261203-2-ST publicado 03/12/2026 12:08 (media 18082396424429604)
 LUA-20261203-2-IG publicado 03/12/2026 12:08 (API retornou erro de limite, mas o post consta no perfil: media 18118771157156913)
+LUA-20261203-3-ST publicado 03/12/2026 17:43 (media 18143516698624776)
