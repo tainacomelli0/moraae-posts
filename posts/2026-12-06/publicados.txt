@@ -1,0 +1,2 @@
+LUA-20261206-1-IG FALHOU 2026-12-06 08:42 (Instagram: Application request limit reached; get_data sem post de hoje após espera)
+LUA-20261206-1-ST publicado 2026-12-06 08:48 (media_id 17953037382349552)
