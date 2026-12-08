@@ -1,3 +1,5 @@
 LUA-20261208-1-LI publicado 2026-12-08 08:43 (urn:li:share:7536032582610903040)
 LUA-20261208-1-ST publicado 2026-12-08 08:43 (media_id 18119129162612067)
 LUA-20261208-1-IG FALHOU 2026-12-08 08:42 (Instagram: Application request limit reached; get_data sem post de hoje após ~60s, não confirmável)
+LUA-20261208-2-LI publicado 2026-12-08 12:08 (urn:li:share:7536084216179167232)
+LUA-20261208-2-ST publicado 2026-12-08 12:08 (media_id 18614815543075834)
