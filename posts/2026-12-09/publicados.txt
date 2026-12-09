@@ -3,3 +3,7 @@ LUA-20261209-1-ST publicado 2026-12-09 08:42 (media_id 18025740821979000)
 LUA-20261209-1-IG FALHOU 2026-12-09 08:42 (Instagram: Application request limit reached; get_data ~60s depois sem post de hoje, cache 114s, não confirmável — nos dias anteriores o post saiu mesmo com esse erro)
 LUA-20261209-2-ST publicado 2026-12-09 12:09 (media_id 18149026897607594)
 LUA-20261209-2-IG FALHOU 2026-12-09 12:09 (Instagram: Application request limit reached; get_data ~60s depois sem post de hoje, cache ~3,5h, não confirmável — pode ter saído mesmo com o erro)
+LUA-20261209-3-LI publicado 2026-12-09 17:42 (urn:li:share:7536530788067139584)
+LUA-20261209-3-ST publicado 2026-12-09 17:42 (media_id 18135813115690239)
+LUA-20261209-3-IG FALHOU 2026-12-09 17:42 (Instagram: Application request limit reached; get_data ~60s depois sem post com a legenda, cache 54s — pode sair mesmo com o erro, como 1-IG e 2-IG)
+NOTA 17:44: get_data confirmou que LUA-20261209-1-IG (media_id 17912781813668738, 11:41 UTC) e LUA-20261209-2-IG (media_id 18122626889097527, 15:08 UTC) foram publicados apesar do erro registrado
