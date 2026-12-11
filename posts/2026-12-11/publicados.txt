@@ -1,3 +1,4 @@
 LUA-20261211-1-IG FALHOU 11/12/2026 08:41 (Instagram: Application request limit reached; get_data às 08:44, cache ~2,5 min, sem post de hoje; não republicado)
 LUA-20261211-1-ST publicado 11/12/2026 08:44 (media_id 18657243127020648)
 LUA-20261211-1-LI não publicado: documento PDF, publicar manualmente
+LUA-20261211-2-LI publicado 11/12/2026 12:08 (urn:li:share:7537171324482248704)
