@@ -1,3 +1,4 @@
 LUA-20261212-1-IG publicado 12/12/2026 08:37 (carrossel 6 imagens, media_id 17999984106018510)
 LUA-20261212-1-ST publicado 12/12/2026 08:37 (media_id 18114145564899957)
 LUA-20261212-1-LI não publicado: documento PDF, publicar manualmente
+LUA-20261212-2-IG publicado 12/12/2026 12:08 (imagem única, media_id 18172637566494070)
